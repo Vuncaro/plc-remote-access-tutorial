@@ -6,7 +6,7 @@ A free, practical guide to programming, monitoring and debugging a PLC **from an
 
 ## 📥 Download
 
-**[Remote_PLC_Access_RaspberryPi.pdf](docs/Remote_PLC_Access_RaspberryPi.pdf)**: v1.1, 15 pages, free, no sign-up.
+**[Remote_PLC_Access_RaspberryPi.pdf](docs/Remote_PLC_Access_RaspberryPi.pdf)**: v1.1, 16 pages, free, no sign-up.
 
 ## How it works
 
